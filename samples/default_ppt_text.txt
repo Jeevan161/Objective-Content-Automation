@@ -1,0 +1,397 @@
+Welcome to the session.
+
+Introduction to Django ORM
+
+E-commerce Backend Development
+Overview of E-Commerce Backend System
+What we will Build
+Django App
+Creating  app
+Registering App
+Database Design
+Creating Product model
+--AGENDA--
+
+Introduction to Django ORM
+Migrations in Django
+Applying Migrations
+Introduction to Django ORM
+Django Admin Panel
+Migration Files, SQL preview
+Table creation,
+Default Django apps
+Superuser, Registering Model
+--AFTER_AGENDA--
+
+IDE
+Initial Setup
+Run these terminal commands step by step :
+Terminal
+python3 -m venv env
+source env/bin/activate
+pip3 install -r requirements.txt
+
+Introduction to Django ORM
+First we will start with the Network Layer
+
+Django model class
+Recap
+Python
+class Product(models.Model):
+   id = models.AutoField(primary_key=True)
+   title = models.CharField(max_length=255)
+   brand = models.CharField(max_length=255)
+   price = models.DecimalField(max_digits=10,decimal_places=2)
+   imageUrl = models.URLField(default = "https://…")
+   rating = models.IntegerField(default=0)
+products/models.py
+Designed the Product model
+We have already written our first Django model (class)
+
+Python
+class Product(models.Model):
+   id = models.AutoField(primary_key=True)
+   title = models.CharField(max_length=255)
+   brand = models.CharField(max_length=255)
+   price = models.DecimalField(max_digits=10,decimal_places=2)
+   imageUrl = models.URLField()
+   rating = models.IntegerField(default=0)
+products/models.py
+Instead of writing SQL queries CREATE TABLE, we defined database structure using a Python class. Let's understand why
+Django model class
+Recap
+
+for application logic
+Python
+for database operations
+SQL
+In backend systems :
+Backend System
+Introduction to Django ORM
+
+Writing Python code in  backend logic
+Writing SQL queries for database tasks
+You constantly switch between:
+Problem in this Approach
+Introduction to Django ORM
+
+This creates:
+Context switching
+Prone to SQL syntax errors
+Time-consuming development process
+Problem in this Approach
+Introduction to Django ORM
+
+So instead of switching languages:
+You write your application logic in Python
+You define database structure in Python itself
+Everything is written only in Python
+Advantages in Django approach
+Introduction to Django ORM
+
+Django lets us define and manage the database using Python , making:
+Development faster
+Cleaner
+Easier to maintain
+Advantages in Django approach
+Introduction to Django ORM
+
+Now, Defining a model in Python does not create the table, so far :
+We've only defined the table structure
+Actual table is not yet created in the database
+Model to Database Table
+Introduction to Django ORM
+
+Python
+class Product(models.Model):
+   id = models.AutoField(primary_key=True)
+   title = models.CharField(max_length=255)
+   brand = models.CharField(max_length=255)
+   price = models.DecimalField(
+           max_digits=10, decimal_places=2)
+   imageUrl = models.URLField()
+   rating = models.IntegerField(default=0)
+Django does not automatically create table
+Products table
+(Not Created Yet)
+id
+title
+brand
+price
+imageUrl
+rating
+Model to Database Table
+Introduction to Django ORM
+
+How do we convert this model into a table in the database?
+This is where Django handles things internally by generating SQL queries using ORM (Object Relational Mapping)
+Model to Database Table
+Introduction to Django ORM
+
+     Reads Python Model
+     Understands Changes
+     Prepares SQL Queries
+2. Django ORM
+Executes SQL
+Creates / Updates Database Table
+3. Database
+We write Python models → Django ORM handles SQL for us
+Python
+from django.db import models
+
+class Product(models.Model):
+   id = models.AutoField(primary_key=True)
+   title = models.CharField(max_length=255)
+   brand = models.CharField(max_length=255)
+   price = models.DecimalField(
+       max_digits=10, decimal_places=2)
+   imageUrl = models.URLField()
+   rating = models.IntegerField(default=0)
+1. Python Model (models.py)
+Model to Database Table
+Introduction to Django ORM
+
+ORM (Object Relational Mapping)
+ORM reads our Python model and prepares the instructions needed for database changes
+To actually apply these instructions, we must follow certain steps
+Model to Database Table
+Introduction to Django ORM
+
+Step 1 - Creating Migration Files
+First we will start with the Network Layer
+
+python manage.py makemigrations
+Creates migration files (instructions)
+This is done using a command:
+Creating Migration Files
+Understanding Migrations in Django
+Python
+python3 manage.py makemigrations
+
+Creates a migration file inside the migrations folder
+Detects new or modified models
+Django ORM reads the model changes
+After running this command:
+1
+2
+3
+Creating Migration Files
+Understanding Migrations in Django
+
+Creating Migration Files
+Understanding Migrations in Django
+
+This migration file contains instructions about what changes should happen in the database, but it does NOT contain or execute SQL queries
+Creating Migration Files
+Understanding Migrations in Django
+
+converts migration instructions into SQL and displays them
+sqlmigrate
+app name where the model exists
+products
+Migration file number (0001_initial.py)
+0001
+python manage.py sqlmigrate products 0001
+To see the SQL generated by Django after creating migrations, we use:
+SQL preview from migrations
+Understanding Migrations in Django
+Python
+python3 manage.py sqlmigrate products 0001
+
+This command only shows the SQL
+It does NOT run
+SQL preview from migrations
+Understanding Migrations in Django
+
+Next we have to run command to execute this query
+SQL preview from migrations
+Understanding Migrations in Django
+
+Quiz Time!
+
+Step 2 -Applying Migrations
+First we will start with the Network Layer
+
+To create the table in the database
+Python
+python3 manage.py migrate
+Database table creation
+Applying Migrations
+
+Creates the actual tables
+Converts instructions to SQL queries
+Takes all migration files
+This command:
+Executes those SQL queries
+2
+3
+1
+4
+Database table creation
+Applying Migrations
+
+When you run:
+Python
+python3 manage.py migrate
+Database table creation
+Applying Migrations
+
+Django applies migrations for the entire project, not just your products app
+Database table creation
+Applying Migrations
+
+That's why you see multiple entries like:
+auth
+admin
+contenttypes
+sessions
+products (your app)
+These first four are default Django apps that come pre-installed with every Django project
+Default Django apps
+Applying Migrations
+
+We created models (Product)
+We created migrations
+We created database tables
+Python model
+makemigration
+Migration file
+migrate
+Database table
+Database table creation
+Applying Migrations
+
+How do we manage our data easily, such as adding, editing, or deleting products?
+But now the question is:
+Instead of writing SQL,  Django gives us a ready-made interface called Django Admin Panel
+Database table creation
+Applying Migrations
+
+Django Admin Panel
+First we will start with the Network Layer
+
+To access Django Admin Panel we need a special user:
+Admin user with full control
+Superuser
+Superuser
+Django Admin Panel
+
+Enter details
+Run command
+Creating a Superuser
+Django will ask:
+3
+1
+Python
+python3 manage.py createsuperuser
+e.g. admin
+Username
+optional but recommended
+Email
+secure password
+Password
+Superuser
+Django Admin Panel
+
+Password will NOT be visible while typing
+Django will ask confirmation if password is weak
+Important
+Superuser
+Django Admin Panel
+
+Full admin permissions
+Access to Django Admin Panel
+Ability to manage all models
+Now, Django creates a user in the database with:
+Superuser
+Django Admin Panel
+
+Then go to browser:
+Run server:
+http://<domain_url>/admin
+Login with superuser credentials
+Now you will see the Django Admin Dashboard
+Creating a Superuser
+2
+1
+Terminal Command
+python3 manage.py runserver
+3
+5
+4
+6
+Superuser
+Django Admin Panel
+
+Dashboard
+Django Admin Panel
+
+But wait… Why don't we see the Product table yet?
+Because Django doesn't automatically show models in admin, we need to register it.
+Dashboard
+Django Admin Panel
+
+products/admin.py
+Python
+from .models import Product
+admin.site.register(Product)
+Registering Model
+Django Admin Panel
+
+Now refresh admin panel
+Product table
+Registering Model
+Django Admin Panel
+Product table
+You will see:
+
+Now refresh admin panel
+You will see:
+Registering Model
+Django Admin Panel
+Django automatically displays model names in plural form by adding "s" by default
+
+Add new products
+What you can do in Admin Panel
+Django Admin Panel
+
+What you can do in Admin Panel
+Django Admin Panel
+
+You can now use the Django Admin Panel to quickly perform CRUD operations on the Product model for testing and understanding
+Later, we will create our own views and UI to handle CRUD.
+CRUD Operations
+Django Admin Panel
+
+In our project, we get a db.sqlite3 file because Django uses SQLite as the default database
+SQLite is a file-based database, so all tables and data are stored inside this single file
+Auto-generated files
+Default DB
+Django Admin Panel
+
+Currently, Django is using SQLite (default):
+Django uses SQLite by default, but we can switch to other databases by just changing the configuration in settings.py
+Default DB
+Django Admin Panel
+
+Quiz Time!
+
+Introduction to Django ORM
+Introduction to Django ORM
+Migrations in Django
+Creating Migration Files
+SQL preview
+Applying Migrations
+Table creation
+Default Django apps
+Django Admin Panel
+Superuser
+Registering Model
+
+And finally…
+
+Your feedback is really important to us.
+We have an entire team here to go through your feedback and work on making your entire learning experience in a much better way.
+You can submit your feedback by clicking on the submit feedback button below this video.
+
+Django Forms | Part 1

@@ -1,0 +1,89 @@
+{
+  "scope_id": "classroom_quiz_a",
+  "scope_type": "classroom_quiz",
+  "micro_learning_outcomes": [
+    {
+      "outcome": "differentiate_frontend_and_backend_roles",
+      "bloom_category": "compare",
+      "bloom_level": "understand",
+      "skill_type": "comparison",
+      "concept": "Frontend vs Backend",
+      "sub_concept": null,
+      "description": "Differentiate between the roles of frontend and backend in a web application.",
+      "learner_action": "differentiate",
+      "syntax": null,
+      "source_scope": "classroom_quiz_a",
+      "justification": "The content contrasts the frontend as the user interface and the backend as the logic and data handler.",
+      "source_evidence": "Frontend vs Backend: Frontend... Backend: Handles logic, data, and decisions."
+    },
+    {
+      "outcome": "explain_how_web_apps_work",
+      "bloom_category": "understanding",
+      "bloom_level": "understand",
+      "skill_type": "process_understanding",
+      "concept": "How Web Apps Work",
+      "sub_concept": null,
+      "description": "Explain the process by which web applications store data, process requests, and provide results in real time.",
+      "learner_action": "explain",
+      "syntax": null,
+      "source_scope": "classroom_quiz_a",
+      "justification": "The content describes how web apps function as dynamic systems performing tasks like storing data and processing requests.",
+      "source_evidence": "How Web Apps Work: Websites allow us to perform everyday tasks... provide results in real time."
+    },
+    {
+      "outcome": "describe_backend_operations_in_web_apps",
+      "bloom_category": "understanding",
+      "bloom_level": "understand",
+      "skill_type": "process_understanding",
+      "concept": "Backend Operations",
+      "sub_concept": null,
+      "description": "Describe the three main tasks performed by the backend in web applications: storing data, processing requests, and responding to users.",
+      "learner_action": "describe",
+      "syntax": null,
+      "source_scope": "classroom_quiz_a",
+      "justification": "The content outlines the backend's primary tasks and its role as the engine of a web application.",
+      "source_evidence": "Backend Operations: The backend performs three main tasks... where logic, data, and decisions happen."
+    },
+    {
+      "outcome": "explain_request_response_flow_in_backend",
+      "bloom_category": "understanding",
+      "bloom_level": "understand",
+      "skill_type": "process_understanding",
+      "concept": "Backend Operations",
+      "sub_concept": "Request-Response Flow",
+      "description": "Explain how the backend handles the request-response flow in web applications.",
+      "learner_action": "explain",
+      "syntax": null,
+      "source_scope": "classroom_quiz_a",
+      "justification": "The content highlights the backend's role in receiving requests, processing them, and sending responses.",
+      "source_evidence": "Request-response flow: Receives requests, processes them, and sends responses."
+    }
+  ],
+  "coverage_summary": {
+    "total_outcomes": 4,
+    "definition_count": 0,
+    "recall_count": 0,
+    "understanding_count": 3,
+    "apply_count": 0,
+    "compare_count": 1,
+    "debug_count": 0,
+    "concepts_covered": [
+      "Frontend vs Backend",
+      "How Web Apps Work",
+      "Backend Operations"
+    ],
+    "sub_concepts_covered": [
+      "Request-Response Flow"
+    ],
+    "concepts_with_apply_level": [],
+    "concepts_with_debug_level": []
+  },
+  "validation": {
+    "all_outcomes_from_cleaned_content": true,
+    "no_external_concepts_added": true,
+    "duplicates_removed": true,
+    "scope_preserved": true,
+    "only_supported_bloom_categories_used": true,
+    "assessment_usage_field_removed": true
+  }
+}

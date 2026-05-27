@@ -1,0 +1,34 @@
+{
+  "scope_id": "whole_session",
+  "title": "Introduction to Backend Development with Python and Django",
+  "reading_material": "### How Web Apps Work\nWeb applications are dynamic systems that allow us to perform everyday tasks such as checking bank balances, ordering food, and chatting with friends. These applications store data, process user requests, and provide results in real time. To achieve this, they are built with two main components: the frontend and the backend.\n\n### Frontend vs Backend\nThe **frontend** is the user interface of a web application. It includes elements like buttons, forms, and layouts, which are built using technologies such as HTML, CSS, and JavaScript. Libraries like React are often used to enhance interactivity, making the user experience more engaging.\n\nThe **backend**, on the other hand, is responsible for handling the logic, data, and decisions of the application. For example, when you log in, place an order, or post a photo, the backend processes these actions. It performs three main tasks:\n1. Storing data.\n2. Processing requests.\n3. Responding to users.\n\nThe backend acts as the engine of a web application, ensuring that everything runs smoothly behind the scenes.\n\n### Python in Backend Development\nPython is a popular choice for backend development because it is clean, readable, and beginner-friendly. It powers many real-world applications, including Pinterest, Spotify, YouTube, and Instagram. Python is also widely used in AI-powered applications like chatbots, recommendation systems, and automation workflows.\n\nCommon backend needs that Python can address include:\n- Routing (directing user requests to the correct part of the application).\n- Database connection (storing and retrieving data).\n- User authentication (verifying user identities).\n- Security (protecting data and preventing unauthorized access).\n- Error handling (managing issues that arise during application use).\n\n### Frameworks in Backend Development\nFrameworks are tools that provide ready-made code with built-in rules and structure to handle common tasks. This allows developers to focus on building the core features of their applications without reinventing the wheel. Popular Python frameworks include Flask, FastAPI, and Django.\n\n### Django Framework\nDjango is a high-level Python framework designed to simplify backend development. It handles tasks such as processing requests, interacting with databases, and managing user authentication. Django follows the \"Don’t Repeat Yourself\" principle, which helps reduce repetitive tasks and makes development faster and more efficient.\n\n#### Advantages of Django\n- **Fast Development**: Pre-built components allow developers to build applications quickly.\n- **Minimal Configuration**: Developers can get started without spending too much time on setup.\n- **Built-in Security**: Django includes features to protect against common security threats.\n- **Scalability**: It can handle applications of all sizes, from small projects to large-scale systems.\n\n#### Future-Proof Features\nDjango is actively maintained and includes modern capabilities such as support for APIs and asynchronous programming. It is also ready for integration with AI and machine learning technologies, making it a robust choice for future-proof development.\n\nBy understanding these concepts, you can see how Python and Django provide powerful tools for building dynamic and efficient web applications.",
+  "covered_learning_outcomes": [
+    "describe_websites_as_dynamic_systems",
+    "identify_main_components_of_websites",
+    "define_frontend_in_web_development",
+    "list_technologies_used_in_frontend_development",
+    "explain_role_of_react_in_frontend_interactivity",
+    "define_backend",
+    "list_examples_of_backend_operations",
+    "identify_main_tasks_of_backend",
+    "explain_request_response_flow_in_backend",
+    "describe_backend_as_engine_of_web_application",
+    "explain_python_clean_readable_beginner_friendly",
+    "identify_real_world_applications_using_python",
+    "list_ai_powered_applications_using_python",
+    "describe_common_backend_needs",
+    "define_frameworks_in_backend",
+    "explain_frameworks_focus_on_core_features",
+    "list_popular_python_frameworks",
+    "define_django_framework",
+    "explain_django_capabilities",
+    "define_dont_repeat_yourself_principle",
+    "explain_advantages_of_django_framework",
+    "describe_future_proof_features_of_django"
+  ],
+  "validation": {
+    "only_used_given_scope": true,
+    "no_external_concepts_added": true,
+    "all_major_concepts_covered": true
+  }
+}

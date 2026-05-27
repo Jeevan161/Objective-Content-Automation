@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+venv/
+env/
+.idea/
+.DS_Store
+*.log
+*.tmp
+*.bak
+*.swp           

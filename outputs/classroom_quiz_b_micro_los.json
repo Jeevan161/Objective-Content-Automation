@@ -1,0 +1,94 @@
+{
+  "scope_id": "classroom_quiz_b",
+  "scope_type": "classroom_quiz",
+  "micro_learning_outcomes": [
+    {
+      "outcome": "apply_python_to_backend_development_tasks",
+      "bloom_category": "apply",
+      "bloom_level": "apply",
+      "skill_type": "practical_application",
+      "concept": "Python in Backend",
+      "sub_concept": "backend_tasks",
+      "description": "Apply Python's features to handle common backend development tasks such as routing, database connection, and user authentication.",
+      "learner_action": "apply",
+      "syntax": null,
+      "source_scope": "classroom_quiz_b",
+      "justification": "Python's role in backend development is highlighted with specific tasks it can handle.",
+      "source_evidence": "Python is clean, readable, and beginner-friendly, making it ideal for backend development. Common backend needs include routing, database connection, user authentication, security, and error handling."
+    },
+    {
+      "outcome": "differentiate_between_python_frameworks",
+      "bloom_category": "compare",
+      "bloom_level": "understand",
+      "skill_type": "comparison",
+      "concept": "Frameworks in Backend",
+      "sub_concept": "Python frameworks",
+      "description": "Differentiate between popular Python frameworks like Flask, FastAPI, and Django based on their features and use cases.",
+      "learner_action": "differentiate",
+      "syntax": null,
+      "source_scope": "classroom_quiz_b",
+      "justification": "The content introduces multiple Python frameworks and their role in backend development.",
+      "source_evidence": "Popular Python frameworks include Flask, FastAPI, and Django."
+    },
+    {
+      "outcome": "explain_django_advantages_in_backend_development",
+      "bloom_category": "understanding",
+      "bloom_level": "understand",
+      "skill_type": "conceptual_clarity",
+      "concept": "Django Framework",
+      "sub_concept": "advantages",
+      "description": "Explain the advantages of using Django for backend development, including fast development, built-in security, and scalability.",
+      "learner_action": "explain",
+      "syntax": null,
+      "source_scope": "classroom_quiz_b",
+      "justification": "Django's advantages are explicitly outlined in the content.",
+      "source_evidence": "Key advantages: fast development with pre-built components, minimal configuration, built-in security, and scalability."
+    },
+    {
+      "outcome": "understand_django_future_proof_features",
+      "bloom_category": "understanding",
+      "bloom_level": "understand",
+      "skill_type": "conceptual_clarity",
+      "concept": "Django Framework",
+      "sub_concept": "future-proof features",
+      "description": "Understand how Django's active maintenance, scalability, and modern capabilities make it future-proof for backend development.",
+      "learner_action": "understand",
+      "syntax": null,
+      "source_scope": "classroom_quiz_b",
+      "justification": "The content emphasizes Django's readiness for future technologies and its modern capabilities.",
+      "source_evidence": "Future-proof with active maintenance, scalability, modern capabilities (APIs, Async), and AI/ML integration readiness."
+    }
+  ],
+  "coverage_summary": {
+    "total_outcomes": 4,
+    "definition_count": 0,
+    "recall_count": 0,
+    "understanding_count": 2,
+    "apply_count": 1,
+    "compare_count": 1,
+    "debug_count": 0,
+    "concepts_covered": [
+      "Python in Backend",
+      "Frameworks in Backend",
+      "Django Framework"
+    ],
+    "sub_concepts_covered": [
+      "backend_tasks",
+      "Python frameworks",
+      "advantages",
+      "future-proof features"
+    ],
+    "concepts_with_apply_level": [
+      "Python in Backend"
+    ],
+    "concepts_with_debug_level": []
+  },
+  "validation": {
+    "all_outcomes_from_cleaned_content": true,
+    "no_external_concepts_added": true,
+    "duplicates_removed": true,
+    "scope_preserved": true,
+    "only_supported_bloom_categories_used": true,
+    "assessment_usage_field_removed": true
+  }
+}
